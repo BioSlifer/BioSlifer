@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
+🐉 BioSlifer
+Streamer, criador de ferramentas pra live e entusiasta de horror.
+Blumenau/SC, Brasil 🇧🇷
+[Twitch](https://www.twitch.tv/bioslifer)
+[YouTube](https://www.youtube.com/@BioSlifer)
+</div>
 
-<!--
-**BioSlifer/BioSlifer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 E aí!
+Sou o Bio, streamer na Twitch e criador no YouTube. Por aqui eu posto as ferramentas que construo pras minhas lives — quase tudo nasce de uma necessidade real do canal e vai sendo lapidado com o uso ao vivo, com feedback da comunidade do Covil do Bio.
+Curto horror sobrenatural opressivo, jogos de atmosfera (Skyrim, Bloodborne, BioShock), filmes de terror asiático e construir coisas que deixam a live mais divertida.
+🛠️ Projetos
+Projeto
+O que é
+👀 Lurkerino
+Extensão de navegador que vigia teus canais favoritos da Twitch e abre a live sozinha quando o streamer entra — pra tu nunca perder o começo.
+🦥 Assistente
+Assistente de voz local que lê e responde o chat da live, com cérebro local ou na nuvem e voz clonada.
+💬 Overlay de chat
+Overlay de chat da Twitch pro OBS: badges, emotes 7TV/BetterTTV, sem fundo, do jeito que eu queria e não achei pronto.
+🐆 Jaguara
+Bot de IA pro StreamElements na Twitch.
+Alguns projetos ainda estão em desenvolvimento ativo e chegam aqui conforme ficam prontos pra compartilhar.
+🎮 No canal
+Lives na Twitch: gameplay, reacts e conversa com o chat
+YouTube: vídeos de react e gameplay
+Discord: Covil do Bio
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+Feito com café, teimosia e ajuda de IA. ☕
+</div>
