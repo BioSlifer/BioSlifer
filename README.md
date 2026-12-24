@@ -26,7 +26,6 @@ Curto horror sobrenatural opressivo, jogos de atmosfera (Skyrim, Bloodborne, Bio
 | 👀 **Lurkerino** | Extensão de navegador que vigia teus canais favoritos da Twitch e abre a live sozinha quando o streamer entra — pra tu nunca perder o começo. |
 | 🦥 **Assistente** | Assistente de voz local que lê e responde o chat da live, com cérebro local ou na nuvem e voz clonada. |
 | 💬 **Overlay de chat** | Overlay de chat da Twitch pro OBS: badges, emotes 7TV/BetterTTV, sem fundo, do jeito que eu queria e não achei pronto. |
-| 🐆 **Jaguara** | Bot de IA pro StreamElements na Twitch. |
 
 > Alguns projetos ainda estão em desenvolvimento ativo e chegam aqui conforme ficam prontos pra compartilhar.
 
